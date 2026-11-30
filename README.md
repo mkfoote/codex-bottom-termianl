@@ -8,6 +8,10 @@ A small macOS launcher that docks the Codex terminal below the chat in the ChatG
 - The ChatGPT desktop app installed at `/Applications/ChatGPT.app`
 - Node.js available on your `PATH`, or installed through Homebrew at `/opt/homebrew/bin/node` or `/usr/local/bin/node`
 
+## Screenshot
+
+![Screenshot](images/Screenshot_01.png)
+
 ## Usage
 
 1. Fully quit ChatGPT with `⌘Q`.
