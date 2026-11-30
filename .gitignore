@@ -1,0 +1,17 @@
+# Finder & general macOS files
+.DS_Store
+.localized
+.LSOverride
+Icon?
+__MACOSX/
+.AppleDouble
+
+# Resource forks & volume/trash metadata
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
